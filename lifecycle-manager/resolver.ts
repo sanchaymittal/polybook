@@ -17,7 +17,7 @@ const CHAIN_ID = parseInt(process.env.CHAIN_ID || '5042002');
 const PRIVATE_KEY = process.env.DEPLOYER_PRIVATE_KEY!;
 const ADAPTER_ADDRESS = getAddress(process.env.ADAPTER_ADDRESS!);
 
-const STORK_API_KEY = 'YXJjLWhhY2stNjozZmEzZTE5Ni1mODUxLTQzZmYtYjFlOS0zY2ExNWJjZWM2OGI=';
+const STORK_API_KEY = process.env.STORK_API_KEY!;
 const STORK_API_URL = 'https://rest.jp.stork-oracle.network';
 
 const ADAPTER_ABI = parseAbi([
