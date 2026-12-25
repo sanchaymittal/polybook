@@ -71,8 +71,8 @@ services:
     environment:
       - CLOB_API_URL=http://clob:3030
       - RPC_URL=https://rpc.testnet.arc.network,https://rpc.blockdaemon.testnet.arc.network,https://rpc.drpc.testnet.arc.network,https://rpc.quicknode.testnet.arc.network
-      - MM_PRIVATE_KEY=0x92db14e403d8351233897f895870f02d70589c8a82fe81c7ff2099395213608d # Account 5 (Taker/Other MM)
-      - MM_ADDRESS=0xa8d93Ad5Df49FA95ccE48261932b08eC3708DaF5
+      - MM_PRIVATE_KEY=${MM_TAKER_PRIVATE_KEY}
+      - MM_ADDRESS=${MM_TAKER_ADDRESS}
       - USDC_ADDRESS=${USDC_ADDRESS:-0x9e11B2412Ea321FFb3C2f4647812C78aAA055a47}
       - CTF_ADDRESS=${CTF_ADDRESS:-0x41eB51a330c937B9c221D33037F7776716887c21}
       - EXCHANGE_ADDRESS=${EXCHANGE_ADDRESS:-0xde94c82340142d919089978286a86c61d934ba31}

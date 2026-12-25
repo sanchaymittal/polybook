@@ -21,7 +21,7 @@ config();
 
 const YELLOW_WS_URL = 'wss://clearnet-sandbox.yellow.com/ws';
 // Using a fixed identity for the Simulator/Orchestrator to allow faucet funding
-const SIMULATOR_PRIVATE_KEY = '0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff81' as `0x${string}`;
+const SIMULATOR_PRIVATE_KEY = process.env.SIMULATOR_PRIVATE_KEY as `0x${string}`;
 // Simulator Address: 0xdD11751cdD3f6EFf01B1f6151B640685bfa5dB4a
 
 const MAKER_ADDRESS = '0xf87faCA915DE5A59379c65Bf2f5cc1727E7D54fC' as Address;

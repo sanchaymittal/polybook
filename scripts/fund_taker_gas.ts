@@ -18,8 +18,7 @@ const arcChain = defineChain({
     },
 });
 
-// Explicitly use the key that has funds
-const DEPLOYER_PRIVATE_KEY = '0x17e0c712f9ea0821e255f820224ee3eb65de3abfc2a57c4fd5103396fe931024' as `0x${string}`;
+const DEPLOYER_PRIVATE_KEY = process.env.DEPLOYER_PRIVATE_KEY as `0x${string}`;
 const TAKER_ADDRESS = '0xa8d93Ad5Df49FA95ccE48261932b08eC3708DaF5' as `0x${string}`;
 
 async function main() {

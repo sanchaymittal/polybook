@@ -29,3 +29,8 @@ typechain-types/
 # Yellow State Export
 *.state.json
 */target
+
+# Keys
+.env.*
+!.env.example
+!.env.*.example
